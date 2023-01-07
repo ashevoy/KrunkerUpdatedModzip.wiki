@@ -1,0 +1,377 @@
+# Sounds
+
+for weapons sounds:  **weapon_`weaponid`_`skinid`.mp3 - `name of the skin`** (if empty, i am unsure. any help is very appreciated)
+
+for other asset mp3s: **`soundname`.mp3 - `sound description`** (if empty, i am unsure. any help is very appreciated)
+
+### weapons:
+
+weapon_1 - sniper default
+* weapon_1_0 - intervention
+* weapon_1_2 - jagdfaust
+* weapon_1_3 - good ol days
+* weapon_1_4 - antimatter
+* weapon_1_5 - scout mastery
+* weapon_1_6 - scouts honor
+* weapon_1_7 - scouts honor
+* weapon_1_8 - kr98
+* weapon_1_9 - crowsnest
+* weapon_1_10 - eliminator
+* weapon_1_11 - m82
+* weapon_1_12 - ex7 cybernetics
+* weapon_1_13 - lunar eclipse
+* weapon_1_15 - venator tigris
+* weapon_1_16 - the new king
+* weapon_1_17 - zhora ii
+* weapon_1_18 - ruinoid
+* weapon_1_19 - longinus
+* weapon_1_20 - exotica-s
+* weapon_1_21 - krpd stalker
+* weapon_1_22 - dyst0_p1
+
+weapon_2 - default ak
+* weapon_2_0 - disintegrator
+* weapon_2_1 - good ol days
+* weapon_2_2 - trigger mastery
+* weapon_2_3 - vss
+* weapon_2_4 - quacker
+* weapon_2_5 - eternal flame
+* weapon_2_6 - cyclone
+* weapon_2_7 - sharkbyte
+* weapon_2_8 - makeshift
+* weapon_2_9 - ta-97
+* weapon_2_10 - city-47
+* weapon_2_11 - lunar
+* weapon_2_13 - present assault
+* weapon_2_14 - tgr-011
+* weapon_2_15 - aj47
+* weapon_2_16 - sanguine
+* weapon_2_17 - vulkan
+* weapon_2_18 - rezu
+
+weapon_3 - pistol default
+* weapon_3_0 - silenced pistol
+* weapon_3_2 - ceretta 92
+* weapon_3_3 - glizzy 22
+* weapon_3_4 - sel1609
+* weapon_3_5 - catgirl
+* weapon_3_6 - lunar
+* weapon_3_8 - 1911
+* weapon_3_16 - 
+
+weapon_4 - smg default
+* weapon_4_0 - exoskeleton
+* weapon_4_0_old - exoskeleton but outdated
+* weapon_4_1 - mp5
+* weapon_4_1_old - mp5
+* weapon_4_2 - bizon
+* weapon_4_3 - 
+* weapon_4_4 - gumballer
+* weapon_4_5 - cataclysm
+* weapon_4_6 - frontliner
+* weapon_4_8 - lunar
+* weapon_4_10 - neko-90
+* weapon_4_11 - pink-90
+* weapon_4_12 - escorpio
+* weapon_4_13 - barebones
+* weapon_4_14 - veccy!
+* weapon_4_15 - esper
+
+weapon_5 - revolver default
+* weapon_5_0 - mastery
+* weapon_5_1 - cryogen iii
+* weapon_5_2 - helios m2
+* weapon_5_3 - lunar
+* weapon_5_5 - snubby
+
+weapon_6 - season 1 double barrel shotgun
+* weapon_6_0 - season 2+ shotguns + nova pump
+* weapon_6_1 - vince mastery
+* weapon_6_2 - old trusty
+* weapon_6_3 - lunar
+* weapon_6_4 - the mighty gobbler
+* weapon_6_6 - overgrown
+* weapon_6_7 - revolving shotgun
+* weapon_6_8 - tavor sg
+* weapon_6_9 - type a
+* weapon_6_10 - good ol days
+* weapon_6_11 - hateful flesh
+
+weapon_7 - default lmg
+* weapon_7_1 - good ol days
+* weapon_7_2 - atlas guardian
+* weapon_7_3 -
+* weapon_7_4 - prism
+* weapon_7_5 - tsh type 105
+* weapon_7_6 - chauchat
+* weapon_7_7 - lunar
+* weapon_7_9 - stocking stuffer
+* weapon_7_10 - egg hunt
+
+weapon_8 - semi season 1
+* weapon_8_0 - semi season 2+
+* weapon_8_1 - mastery
+* weapon_8_2 - sar-502
+* weapon_8_3 - lunar
+* weapon_8_5 - bondsman
+  * weapon_8_5_r_1 & weapon_8_5_r_2 - custom reload sounds for bondsman
+
+weapon_9 - rpg default
+* weapon_9_0 - broadside
+* weapon_9_1 - smaw/mastery
+* weapon_9_2 - lunar
+* weapon_9_3 - coffin cannon
+* weapon_9_6 - froge
+
+weapon_10 - uzi season 1
+* weapon_10_0 - uzi season 2+
+* weapon_10_1 - empg surge
+* weapon_10_2 - agent mastery
+* weapon_10_3 - echelon-2
+* weapon_10_4 - lunar
+* weapon_10_6 - luv is rage
+
+weapon_11 - deagle default
+* weapon_11_0 - silenced
+* weapon_11_1 - gelion mk 1
+* weapon_11_3 - mx-12
+* weapon_11_4 - lunar
+* weapon_11_6 - deserthawk
+* weapon_11_7 - desert hare
+* weapon_11_8 - vulkan's veagle
+
+weapon_12 - alien blaster default
+* weapon_12_0 - cyberblast
+* weapon_12_1 - maximum boost
+* weapon_12_2 - lunar
+
+weapon_14 - crossbow default
+* weapon_14_1 - bowman mastery
+* weapon_14_2 - cafe lancer
+* weapon_14_3 - lunar
+
+weapon_15 - famas default
+* weapon_15_1 - keeper of the deep
+* weapon_15_2 - aug / mastery
+* weapon_15_3 - heatwave
+* weapon_15_4 - lunar
+
+weapon_16 - sawed off default
+* weapon_16_1 - sonic shotgun
+* weapon_16_2 - lunar
+* weapon_16_4 - akaiittou vii
+
+weapon_17 - autopistol
+* weapon_17_0 - present danger
+* weapon_17_1 -
+* weapon_17_3 - cz-75
+* weapon_17_4 - lunar
+* weapon_17_6 - zootiez
+
+weapon_19 - blaster default
+* weapon_19_0 - blastery
+* weapon_19_1 - lunar
+
+weapon_20 - grappler default
+
+weapon_21 - grappler default
+
+weapon_22 - tehchy-9 default
+
+weapon_23 - noob tube default
+
+weapon_24 - slimer default
+
+weapon_25 - zapper default
+
+weapon_26 - juggernaut default
+
+weapon_27 - war machine default
+
+weapon_28 - akimbo pistol default
+* weapon_28_0 - takanomei's myth
+
+weapon_29 - charge rifle default
+* weapon_29_blast - charge rifle blast
+
+### Other sounds
+
+* adrop_0 - airdrop siren
+* adrop_1 - airdrop claiming
+* aim_0 - adsing
+* aim_1 - adsing
+* ambient_1 -
+* ambient_2 -
+* ambient_3 -
+* ambient_4 - marketplace song
+* ambient_6 - citadel
+* ambient_7 -
+* ambient_8 - black market
+* ambient_9 - kpd ambience
+* ambient_11
+* ambient_12 - ranked waiting
+* ambient_14 - ranked
+* ambient_15 - tortuga
+* ambient_16 - tortuga ship
+* ambient_17 -
+* ambient_18 -
+* appear -
+* beep_0 - kranked timer beep
+* bhop_check - level finished in bhop map
+* bhop_reset - level reset in bhop map
+* bo_diff - defuse gamemode
+* bo_plant - defuse gamemode
+* bounce_0 - bounce pad
+* bounce_1 - slimer pad
+* break_wood - broke a block placed by a survivor
+* build_0 - block placed by survivor
+* bundle_1 - halloween bundle
+* bundle_2 - halloween cosmetic bundle
+* bundle_3 - thanksgiving
+* bundle_4 - thanksgiving
+* bundle_5 - xmas
+* bundle_6 - kawaii bundle
+* bundle_7 - easter bundle
+* bundle_10 - cyberpunk bundle
+* bundle_11 - qatar world cup bundle
+* bundle_12 - christmas
+* bundle_13 - new year 2023 bundle
+* buy_0 - spin bought
+* buy_1 - spin bought
+* case_0 - bullet casing dropped
+* case_1 - bullet casing dropped
+* cheer_0 - spin cheer / kids cheering
+* cheer_1 - spin high rarity cheer / sheesh
+* cntd_1 - countdown ranked
+* cntd_2 - countdown ranked
+* cntd_3 - countdown ranked
+* cntd_4 - countdown ranked
+* cntd_5 - countdown ranked
+* collect_0 - collected deposit/kc coin
+* collect_1 - collected deposit/kc coin
+* cough_1 - krunkitis cough
+* cough_2 - krunkitis cough
+* crit_0 - headshot/critical hit sound
+* dial_0 - kpd call button pressed
+* dom_zone_all_0 - unused sound for the domination gamemode
+* dom_zone_all_1 - unused sound for the domination gamemode
+* dom_zone_losing_0 - unused sound for the domination gamemode
+* dom_zone_secured_0 - unused sound for the domination gamemode
+* dom_zone_secured_1 - unused sound for the domination gamemode
+* dom_zone_secured_2 - unused sound for the domination gamemode
+* dom_zone_securing_1 - unused sound for the domination gamemode
+* dom_zone_securing_2 - unused sound for the domination gamemode
+* dragon_0 - skytemple dragon easter egg
+* earwind_0 - ambient sound
+* egg_0 - all eggs found (easter event)
+* egg_1 - +1 egg found (easter event)
+* explosion - explosion sound from rocket launcher/any other explosion creating weapons
+* fart_0 - fart (used on hackertagged accounts)
+* feed_1 -
+* gclick_0 - attempt to shoot with no ammo left
+* ghost_attack - soul sanctum(old raid) ghost sound
+* ghost_death - soul sanctum(old raid) ghost sound
+* ghost_idle_0 - soul sanctum(old raid) ghost sound
+* ghost_tp - soul sanctum(old raid) ghost sound
+* gift_0 - gift unwrapping sound
+* gong_0 - gong from the skytemple dragon easter egg
+* headshot_0 - headshot kill sound
+* hit_0 - leg/bodyshot hit sound
+* hover_0 - hovering over UI button
+* hover_1 - hovering over UI button
+* impact_0 - hit by projectile
+* jug_0 - sound playing when you call in the juggernaut streak
+* jump_0 - jump sound
+* jump_1 - jump sound
+* land_1 - landing sound
+* limited_0 - pirate limited item shop
+* limited_1 - army limited item shop
+* limited_2 - futuristic limited item shop
+* limited_3 - candy limited item shop (same sound as easter bundle)
+* limited_4 - meme limited item shop
+* medal_0 - regular medal sound
+* medal_1 - account level up medal sound
+* melee_12 - crowbar
+* melee_14 - combat banana
+* melee_19 - shuriken
+* melee_25 - (unused) chain blade
+* melee_25_1 - (unused) chain blade
+* melee_30 - unused, unnamed melee
+* melee_38 - citizens arrest
+* melee_42 - airhorn
+* melee_65 - present basher
+* melee_e - melee examination(?)
+* melee_equip - melee equip
+* menu_0 -
+* menu_open -
+* notif_0 -
+* nuke_0 - nuke landing sound
+* paper_1 -
+* pick_0 -
+* pick_1 -
+* pickup_0 -
+* pop_2 - ranked splash text
+* pop_3 - ranked splash text
+* punch_0 - punch
+* punch_1 - punch
+* reload_1 - reload started
+* reload_2 - reload ended
+* reload_3 - spawning in/getting ammo from something external
+* reward - spin end
+* rico_1 - ball ricocheting near you
+* rico_2 - ball ricocheting near you
+* ring_0 - kpd call in process
+* scare_0 -
+* scare_1 - VERY SCARY SOUND!!!!! (from airdrops and custom maps)
+* select_0 - button pressed
+* shoe_1 - squeakers shoe
+* shoe_2 - bunnies shoe
+* shoe_19 - who farted ? shoe
+* shoe_28 - LOUD shoe
+* sigh_0 - kpd menu sound
+* sigh_1 - kpd menu sound
+* siren_0 - nuke siren
+* siren_1 - kpd siren (successful kpd call)
+* slide_0 - sliding sound
+* spray - spray
+* spray_1 -
+* step_0 - step on regular ground
+* step_1 - step on regular ground
+* step_2 - step on regular ground
+* stepsa_0 - step on sand
+* stepsa_1 - step on sand
+* stepsno_0 - step on snow
+* stepsno_1 - step on snow
+* stepsno_2 - step on snow
+* stepwat_0 - step on watery ground
+* stepwat_1 - step on watery ground
+* stepwo_0 - step on wool
+* stepwo_1 - step on wool
+* store - marketplace opened
+* swing_0 -
+* swsh_0_0 - melee swoosh sound
+* swsh_0_1 - melee swoosh sound
+* swsh_12_0 - crowbar swoosh
+* swsh_12_1 - crowbar swoosh
+* swsh_14_0 - banana swoosh
+* swsh_14_1 - banana swoosh
+* swsh_19_0 - shuriken swoosh
+* swsh_19_1 - shuriken swoosh
+* swsh_def_0 - punch swoosh
+* swsh_def_1 - punch swoosh
+* takedmg_0 - hurt sound
+* takedmg_1 - hurt sound
+* taunt_0 - prophunt/hide and seek taunt
+* taunt_1 - prophunt/hide and seek taunt
+* taunt_2 - blue trapped airdrop / prophunt/hide and seek taunt
+* taunt_3 - epic trapped airdrop / prophunt/hide and seek taunt
+* taunt_4 - legendary trapped airdrop / prophunt/hide and seek taunt
+* taunt_5 - legendary trapped airdrop / prophunt/hide and seek taunt
+* tick_0 -
+* voice_0 -
+* voice_1 -
+* whizz_0 - bullet flying close to you
+* whizz_1 - bullet flying close to you
+* whoosh_0 -
+* woosh_0 -
+* zap_0 - zapper effect sound
