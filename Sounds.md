@@ -4,7 +4,7 @@ for weapon sounds:  **weapon_`weaponid`_`skinid`.mp3 - `name of the skin`** (if 
 
 for other asset mp3s: **`soundname`.mp3 - `sound description`** (if empty, i am unsure. any help is very appreciated)
 
-### weapons:
+### weapons
 
 weapon_1 - sniper default
 * weapon_1_0 - intervention
