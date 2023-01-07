@@ -1,6 +1,6 @@
 # Sounds
 
-for weapons sounds:  **weapon_`weaponid`_`skinid`.mp3 - `name of the skin`** (if empty, i am unsure. any help is very appreciated)
+for weapon sounds:  **weapon_`weaponid`_`skinid`.mp3 - `name of the skin`** (if empty, i am unsure. any help is very appreciated)
 
 for other asset mp3s: **`soundname`.mp3 - `sound description`** (if empty, i am unsure. any help is very appreciated)
 
