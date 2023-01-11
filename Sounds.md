@@ -124,6 +124,7 @@ weapon_9 - rpg default
 * weapon_9_2 - lunar
 * weapon_9_3 - coffin cannon
 * weapon_9_6 - froge
+* weapon_9_7 - kork launcher
 
 weapon_10 - uzi season 1
 * weapon_10_0 - uzi season 2+
