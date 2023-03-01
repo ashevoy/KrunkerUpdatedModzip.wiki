@@ -152,6 +152,7 @@ weapon_14 - crossbow default
 * weapon_14_1 - bowman mastery
 * weapon_14_2 - cafe lancer
 * weapon_14_3 - lunar
+* weapon_14_5 - LOVESTRUCK
 
 weapon_15 - famas default
 * weapon_15_1 - keeper of the deep
