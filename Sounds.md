@@ -92,78 +92,79 @@ weapon_6 - season 1 double barrel shotgun
 * weapon_6_2 - old trusty
 * weapon_6_3 - lunar
 * weapon_6_4 - the mighty gobbler
-* weapon_6_6 - overgrown
-* weapon_6_7 - revolving shotgun
-* weapon_6_8 - tavor sg
-* weapon_6_9 - type a
-* weapon_6_10 - good ol days
-* weapon_6_11 - hateful flesh
+* weapon_6_6 - Overgrown
+* weapon_6_7 - Revolving Shotgun 
+* weapon_6_8 - Tavor SG
+* weapon_6_9 - Type A
+* weapon_6_10 - Good ol' days
+* weapon_6_11 - Hateful Flesh
 
 weapon_7 - default lmg
-* weapon_7_1 - good ol days
-* weapon_7_2 - atlas guardian
+* weapon_7_1 - Good ol' days
+* weapon_7_2 - Atlas gmGuardian
 * weapon_7_3 -
-* weapon_7_4 - prism
-* weapon_7_5 - tsh type 105
-* weapon_7_6 - chauchat
-* weapon_7_7 - lunar
-* weapon_7_9 - stocking stuffer
-* weapon_7_10 - egg hunt
+* weapon_7_4 - Prism
+* weapon_7_5 - TSH Type 105
+* weapon_7_6 - Chauchat
+* weapon_7_7 - Lunar
+* weapon_7_9 - Stocking Stuffer
+* weapon_7_10 - Egg Hunt
 
 weapon_8 - semi season 1
 * weapon_8_0 - semi season 2+
-* weapon_8_1 - mastery
-* weapon_8_2 - sar-502
-* weapon_8_3 - lunar
-* weapon_8_5 - bondsman
+* weapon_8_1 - Mastery
+* weapon_8_2 - SAR-502
+* weapon_8_3 - Lunar
+* weapon_8_5 - Bondsman
   * weapon_8_5_r_1 & weapon_8_5_r_2 - custom reload sounds for bondsman
 
 weapon_9 - rpg default
-* weapon_9_0 - broadside
-* weapon_9_1 - smaw/mastery
-* weapon_9_2 - lunar
-* weapon_9_3 - coffin cannon
-* weapon_9_6 - froge
-* weapon_9_7 - kork launcher
+* weapon_9_0 - Broadside
+* weapon_9_1 - SMAW/Mastery
+* weapon_9_2 - Lunar
+* weapon_9_3 - Coffin Cannon
+* weapon_9_6 - Froge
+* weapon_9_7 - Kork Launcher
 
 weapon_10 - uzi season 1
 * weapon_10_0 - uzi season 2+
-* weapon_10_1 - empg surge
-* weapon_10_2 - agent mastery
-* weapon_10_3 - echelon-2
-* weapon_10_4 - lunar
-* weapon_10_6 - luv is rage
+* weapon_10_1 - EMPG Surge
+* weapon_10_2 - Agent Mastery
+* weapon_10_3 - Echelon-2
+* weapon_10_4 - Lunar
+* weapon_10_6 - Luv is rage
 
 weapon_11 - deagle default
-* weapon_11_0 - silenced
-* weapon_11_1 - gelion mk 1
-* weapon_11_3 - mx-12
-* weapon_11_4 - lunar
-* weapon_11_6 - deserthawk
-* weapon_11_7 - desert hare
-* weapon_11_8 - vulkan's veagle
+* weapon_11_0 - Silenced
+* weapon_11_1 - Gelion MK 1
+* weapon_11_3 - MX-12
+* weapon_11_4 - Lunar 
+* weapon_11_6 - Deserthawk
+* weapon_11_7 - Desert Hare
+* weapon_11_8 - Vulkan's Veagle 
 
 weapon_12 - alien blaster default
-* weapon_12_0 - cyberblast
-* weapon_12_1 - maximum boost
-* weapon_12_2 - lunar
+* weapon_12_0 - Cyberblast
+* weapon_12_1 - Maximum Boost
+* weapon_12_2 - Lunar 
+* weapon_12_4 - Cupids Blaster
 
 weapon_14 - crossbow default
-* weapon_14_1 - bowman mastery
-* weapon_14_2 - cafe lancer
-* weapon_14_3 - lunar
+* weapon_14_1 - Mastery
+* weapon_14_2 - Cafe Lancer
+* weapon_14_3 - Lunar
 * weapon_14_5 - LOVESTRUCK
 
 weapon_15 - famas default
-* weapon_15_1 - keeper of the deep
-* weapon_15_2 - aug / mastery
-* weapon_15_3 - heatwave
-* weapon_15_4 - lunar
+* weapon_15_1 - Keeper Of The Deep
+* weapon_15_2 - AUG / Mastery
+* weapon_15_3 - Heatwave
+* weapon_15_4 - Lunar
 
 weapon_16 - sawed off default
-* weapon_16_1 - sonic shotgun
-* weapon_16_2 - lunar
-* weapon_16_4 - akaiittou vii
+* weapon_16_1 - Sonic Shotgun
+* weapon_16_2 - Lunar 
+* weapon_16_4 - Akaiittou VII
 
 weapon_17 - autopistol
 * weapon_17_0 - present danger
