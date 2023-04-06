@@ -8,90 +8,99 @@ for other asset mp3s: **`soundname`.mp3 - `sound description`** (if empty, i am 
 
 ### Weapons
 
-weapon_1 - sniper default
-* weapon_1_0 - intervention
-* weapon_1_2 - jagdfaust
-* weapon_1_3 - good ol days
-* weapon_1_4 - antimatter
-* weapon_1_5 - scout mastery
-* weapon_1_6 - scouts honor
-* weapon_1_7 - scouts honor
-* weapon_1_8 - kr98
-* weapon_1_9 - crowsnest
-* weapon_1_10 - eliminator
-* weapon_1_11 - m82
-* weapon_1_12 - ex7 cybernetics
-* weapon_1_13 - lunar eclipse
-* weapon_1_15 - venator tigris
-* weapon_1_16 - the new king
-* weapon_1_17 - zhora ii
-* weapon_1_18 - ruinoid
-* weapon_1_19 - longinus
-* weapon_1_20 - exotica-s
-* weapon_1_21 - krpd stalker
-* weapon_1_22 - dyst0_p1
+weapon_1 - Sniper default
+* weapon_1_0 - Intervention
+* weapon_1_2 - Jagdfaust
+* weapon_1_3 - Good ol days
+* weapon_1_4 - Antimatter
+* weapon_1_5 - Mastery
+* weapon_1_6 - Scouts Honor
+* weapon_1_7 - Scouts Honor
+* weapon_1_8 - KR98
+* weapon_1_9 - Crowsnest
+* weapon_1_10 - Eliminator
+* weapon_1_11 - M82
+* weapon_1_12 - EX7 Cybernetics
+* weapon_1_13 - Lunar 
+* weapon_1_15 - Venator tigris
+* weapon_1_16 - The new king
+* weapon_1_17 - Zhora II
+* weapon_1_18 - Ruinoid
+* weapon_1_19 - Longinus
+* weapon_1_20 - Exotica-S
+* weapon_1_21 - KRPD Stalker
+* weapon_1_22 - Dyst0_p1
+* weapon_1_23 - DES Technodyne
+* weapon_1_24 - Dracaenod DSG
 
-weapon_2 - default ak
-* weapon_2_0 - disintegrator
-* weapon_2_1 - good ol days
-* weapon_2_2 - trigger mastery
-* weapon_2_3 - vss
-* weapon_2_4 - quacker
-* weapon_2_5 - eternal flame
-* weapon_2_6 - cyclone
-* weapon_2_7 - sharkbyte
-* weapon_2_8 - makeshift
-* weapon_2_9 - ta-97
-* weapon_2_10 - city-47
-* weapon_2_11 - lunar
-* weapon_2_13 - present assault
-* weapon_2_14 - tgr-011
-* weapon_2_15 - aj47
-* weapon_2_16 - sanguine
-* weapon_2_17 - vulkan
-* weapon_2_18 - rezu
+weapon_2 - default AK
+* weapon_2_0 - Disintegrator
+* weapon_2_1 - Good ol days
+* weapon_2_2 - Mastery
+* weapon_2_3 - VSS
+* weapon_2_4 - Quacker
+* weapon_2_5 - Eternal flame
+* weapon_2_6 - Cyclone
+* weapon_2_7 - Sharkbyte
+* weapon_2_8 - Makeshift
+* weapon_2_9 - TA-97
+* weapon_2_10 - City-47
+* weapon_2_11 - Lunar
+* weapon_2_13 - Present Assault
+* weapon_2_14 - TGR-011
+* weapon_2_15 - AJ47
+* weapon_2_16 - Sanguine
+* weapon_2_17 - Vulkan
+* weapon_2_18 - Rezu
+* weapon_2_19 - 
+* weapon_2_20 - DOS
 
-weapon_3 - pistol default
-* weapon_3_0 - silenced pistol
-* weapon_3_2 - ceretta 92
-* weapon_3_3 - glizzy 22
-* weapon_3_4 - sel1609
-* weapon_3_5 - catgirl
-* weapon_3_6 - lunar
+weapon_3 - Pistol default
+* weapon_3_0 - Silenced Pistols
+* weapon_3_2 - Ceretta 92
+* weapon_3_3 - Glizzy 22
+* weapon_3_4 - Sel1609
+* weapon_3_5 - Catgirl
+* weapon_3_6 - Lunar
 * weapon_3_8 - 1911
+* weapon_3_9 - Good ol days
+* weapon_3_10 - DESTINY
 * weapon_3_16 - 
 
-weapon_4 - smg default
-* weapon_4_0 - exoskeleton
-* weapon_4_0_old - exoskeleton but outdated
-* weapon_4_1 - mp5
-* weapon_4_1_old - mp5
-* weapon_4_2 - bizon
+weapon_4 - SMG default
+* weapon_4_0 - Exoskeleton
+* weapon_4_0_old - Exoskeleton unused
+* weapon_4_1 - MP5
+* weapon_4_1_old - MP5 unused
+* weapon_4_2 - Bizon
 * weapon_4_3 - 
-* weapon_4_4 - gumballer
-* weapon_4_5 - cataclysm
-* weapon_4_6 - frontliner
-* weapon_4_8 - lunar
-* weapon_4_10 - neko-90
-* weapon_4_11 - pink-90
-* weapon_4_12 - escorpio
-* weapon_4_13 - barebones
+* weapon_4_4 - Gumballer
+* weapon_4_5 - Cataclysm
+* weapon_4_6 - Frontliner
+* weapon_4_8 - Lunar
+* weapon_4_10 - Neko-90
+* weapon_4_11 - Pink-90
+* weapon_4_12 - Escorpio
+* weapon_4_13 - Barebones
 * weapon_4_14 - veccy!
-* weapon_4_15 - esper
+* weapon_4_15 - Esper
+* weapon_4_17 - Good ol' days 
+* weapon_4_18 - Bloc 97
 
 weapon_5 - revolver default
-* weapon_5_0 - mastery
-* weapon_5_1 - cryogen iii
-* weapon_5_2 - helios m2
-* weapon_5_3 - lunar
-* weapon_5_5 - snubby
+* weapon_5_0 - Mastery
+* weapon_5_1 - Cryogen III
+* weapon_5_2 - Helios M2
+* weapon_5_3 - Lunar
+* weapon_5_5 - Snubby
+* weapon_5_6 - ARISAKA
 
 weapon_6 - season 1 double barrel shotgun
-* weapon_6_0 - season 2+ shotguns + nova pump
-* weapon_6_1 - vince mastery
-* weapon_6_2 - old trusty
-* weapon_6_3 - lunar
-* weapon_6_4 - the mighty gobbler
+* weapon_6_0 - season 2+ shotguns + Nova Pump
+* weapon_6_1 - Mastery
+* weapon_6_2 - Old Trusty
+* weapon_6_3 - Lunar
+* weapon_6_4 - The mighty gobbler
 * weapon_6_6 - Overgrown
 * weapon_6_7 - Revolving Shotgun 
 * weapon_6_8 - Tavor SG
@@ -142,6 +151,7 @@ weapon_11 - deagle default
 * weapon_11_6 - Deserthawk
 * weapon_11_7 - Desert Hare
 * weapon_11_8 - Vulkan's Veagle 
+* weapon_11_9 - Takao 11
 
 weapon_12 - alien blaster default
 * weapon_12_0 - Cyberblast
@@ -176,6 +186,7 @@ weapon_17 - autopistol
 weapon_19 - blaster default
 * weapon_19_0 - blastery
 * weapon_19_1 - lunar
+* weapon_19_3 - atomic neutraliser
 
 weapon_20 - grappler default
 
