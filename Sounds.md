@@ -210,6 +210,8 @@ weapon_28 - akimbo pistol default
 weapon_29 - charge rifle default
 * weapon_29_blast - charge rifle blast
 
+weapon_31 - compressor default
+
 ### Other sounds
 
 * adrop_0 - airdrop siren
