@@ -6,6 +6,8 @@ for weapon sounds:  **weapon_`weaponid`_`skinid`.mp3 - `name of the skin`** (if 
 
 for other asset mp3s: **`soundname`.mp3 - `sound description`** (if empty, i am unsure. any help is very appreciated)
 
+DISCLAIMER : the 7.1  (7.3.0) sounds will be added in January of 2025. I don't know if the bullseye bundle will have sounds added to it.
+
 ### Weapons
 
 weapon_1 - Sniper default
@@ -31,7 +33,15 @@ weapon_1 - Sniper default
 * weapon_1_21 - KRPD Stalker
 * weapon_1_22 - Dyst0_p1
 * weapon_1_23 - DES Technodyne
-* weapon_1_24 - Dracaenod DSG
+* weapon_1_24 - Dracaena DSG
+* weapon_1_25 - AVENGER
+* weapon_1_26 - Celestialdragon 
+* weapon_1_27 - Hana's Retribution
+* weapon_1_28 - Prostreet
+* weapon_1_29 - Raijin
+* weapon_1_30 - Onuris
+* weapon_1_31 - Cytech
+* weapon_1_32 - Jade Serpent
 
 weapon_2 - default AK
 * weapon_2_0 - Disintegrator
@@ -52,8 +62,12 @@ weapon_2 - default AK
 * weapon_2_16 - Sanguine
 * weapon_2_17 - Vulkan
 * weapon_2_18 - Rezu
-* weapon_2_19 - 
+* weapon_2_19 - Lordship
 * weapon_2_20 - DOS
+* weapon_2_21 - Onic Rifle
+* weapon_2_22 - Evo 05
+* weapon_2_23 - Sen X
+* weapon_2_24 - Mors immatura
 
 weapon_3 - Pistol default
 * weapon_3_0 - Silenced Pistols
@@ -86,6 +100,7 @@ weapon_4 - SMG default
 * weapon_4_15 - Esper
 * weapon_4_17 - Good ol' days 
 * weapon_4_18 - Bloc 97
+* weapon_4_19 - New Choppa
 
 weapon_5 - revolver default
 * weapon_5_0 - Mastery
@@ -94,6 +109,9 @@ weapon_5 - revolver default
 * weapon_5_3 - Lunar
 * weapon_5_5 - Snubby
 * weapon_5_6 - ARISAKA
+* weapon_5_7 - CSR
+* weapon_5_8 - Infernum
+* weapon_5_9 - Tombfang
 
 weapon_6 - season 1 double barrel shotgun
 * weapon_6_0 - season 2+ shotguns + Nova Pump
@@ -107,6 +125,8 @@ weapon_6 - season 1 double barrel shotgun
 * weapon_6_9 - Type A
 * weapon_6_10 - Good ol' days
 * weapon_6_11 - Hateful Flesh
+* weapon_6_12 - Bobot
+* weapon_6_13 - Raider
 
 weapon_7 - default lmg
 * weapon_7_1 - Good ol' days
@@ -118,6 +138,11 @@ weapon_7 - default lmg
 * weapon_7_7 - Lunar
 * weapon_7_9 - Stocking Stuffer
 * weapon_7_10 - Egg Hunt
+* weapon_7_11 - Steampunk
+* weapon_7_12 - Minka
+* weapon_7_13 - Bubbl-T
+* weapon_7_14 - Desert Dweller
+* weapon_7_15 - Anvil
 
 weapon_8 - semi season 1
 * weapon_8_0 - semi season 2+
@@ -126,6 +151,8 @@ weapon_8 - semi season 1
 * weapon_8_3 - Lunar
 * weapon_8_5 - Bondsman
   * weapon_8_5_r_1 & weapon_8_5_r_2 - custom reload sounds for bondsman
+* weapon_8_6 - Imperium
+* weapon_8_7 - X-Factor
 
 weapon_9 - rpg default
 * weapon_9_0 - Broadside
@@ -134,6 +161,7 @@ weapon_9 - rpg default
 * weapon_9_3 - Coffin Cannon
 * weapon_9_6 - Froge
 * weapon_9_7 - Kork Launcher
+* weapon_9_8 - Bunny Launcher
 
 weapon_10 - uzi season 1
 * weapon_10_0 - uzi season 2+
@@ -142,6 +170,8 @@ weapon_10 - uzi season 1
 * weapon_10_3 - Echelon-2
 * weapon_10_4 - Lunar
 * weapon_10_6 - Luv is rage
+* weapon_10_10 - VARX
+* weapon_10_11 - Hastemaker
 
 weapon_11 - deagle default
 * weapon_11_0 - Silenced
@@ -187,12 +217,14 @@ weapon_19 - blaster default
 * weapon_19_0 - blastery
 * weapon_19_1 - lunar
 * weapon_19_3 - atomic neutraliser
+* weapon_19_4 - Orion
 
 weapon_20 - grappler default
 
 weapon_21 - grappler default
 
 weapon_22 - tehchy-9 default
+* weapon_22_3 - Triple threat
 
 weapon_23 - noob tube default
 
